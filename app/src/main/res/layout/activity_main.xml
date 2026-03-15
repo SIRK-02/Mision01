@@ -7,21 +7,21 @@
     android:gravity="center"
     android:padding="20dp">
     <EditText
-        android:id="@+id/Temp"
+        android:id="@+id/eTemperatura"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Ingrese la temperatura"
-        android:inputType="text"/>
+        android:inputType="numberDecimal"/>
     <Button
         android:id="@+id/btnVerificar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Verificar"/>
     <TextView
-        android:id="@+id/Alerta"
+        android:id="@+id/tvResultado"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Alerta"
-        android:textSize=""/>
+        android:text="Estado"
+        android:textSize="20sp"/>
 
 </LinearLayout>
